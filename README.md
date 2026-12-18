@@ -2,6 +2,8 @@
 
 # DetectionRuleAudit v0.2.1-preview
 
+[![Unit tests](https://github.com/Ahmadmb1/DetectionRuleAudit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ahmadmb1/DetectionRuleAudit/actions/workflows/ci.yml)
+
 Portable, vendor-neutral detection health checker for security analysts.
 **Preview — source-available for evaluation only.** Imports Elastic Security, Microsoft Sentinel, Wazuh and Splunk exports, tested on synthetic fixtures and selected documentation examples. Read-only API inventory collectors were tested with mock HTTPS responses; no live product installation has been tested.
 **License:** [Evaluation License](LICENSE). Non-production testing is permitted; all other commercial or non-commercial use requires prior written permission.
@@ -10,7 +12,7 @@ Portable, vendor-neutral detection health checker for security analysts.
 
 ## Quick start
 
-Python 3.9+ is the intended compatibility range. Local tests ran on Python 3.12/Linux. No third-party Python dependencies, server installation or AI service required. From the extracted directory on Windows:
+Python 3.9+ is the intended compatibility range. Release v0.2.1-preview passed all 62 unit tests on Windows, Ubuntu 24.04 and macOS with Python 3.9 and 3.12. No third-party Python dependencies, server installation or AI service required. From the extracted directory on Windows:
 
 ```powershell
 py -3 detectionruleaudit.py examples/sample_input.json --now 2026-12-18T00:00:00Z
