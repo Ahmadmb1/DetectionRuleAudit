@@ -1,0 +1,3 @@
+title,disabled,is_scheduled,search
+Activity,0,1,"index=demo | stats count"
+Old report,1,0,"index=demo | stats count"

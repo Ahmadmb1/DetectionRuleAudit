@@ -1,0 +1,85 @@
+DetectionRuleAudit Evaluation License, Version 1.0
+
+Copyright (c) 2026 Ahmed Almutairi. All rights reserved.
+
+1. Parties and scope
+"Licensor" means the holder of the rights in DetectionRuleAudit who makes
+this Software available under these terms. "Software" means the
+DetectionRuleAudit code, documentation, and bundled example files made
+available under this license. These terms apply to the extent the
+Licensor holds and can license the relevant rights.
+
+2. Limited evaluation permission
+Subject to compliance with these terms, the Licensor grants you a
+royalty-free, non-exclusive, non-transferable, non-sublicensable
+permission to download, inspect, install, make necessary private
+copies of, configure and run the unmodified Software solely to test
+or evaluate its functionality in an authorized, non-production
+environment. This permission includes internal evaluation by
+individuals or organizations, including businesses, provided that
+the evaluation is not an operational service, paid client work, or
+part of delivering products or services to third parties. No fixed
+trial period is imposed by these terms.
+
+3. Uses requiring separate authorization
+All use beyond the limited permission in Section 2 requires the
+Licensor's prior, express, written permission under separate terms,
+whether the intended use is commercial or non-commercial.
+
+In particular, the evaluation permission does not authorize:
+(a) regular internal or production security operations, automated
+    monitoring in production, or operational reliance on results;
+(b) academic, charitable, governmental, educational or other
+    non-commercial deployment beyond the permitted evaluation;
+(c) paid consulting, managed services, customer assessments, resale,
+    rental, monetization, or incorporation into commercial offerings;
+(d) modification of the Software, creation or distribution of
+    derivative software, redistribution, sublicensing or transfer
+    of the Software, whether or not a fee is charged.
+
+A request for permission, lack of a reply, a public repository,
+or receipt of a copy is not written approval for these activities.
+The Licensor may grant separate permissions, with or without fees,
+on conditions agreed in writing.
+
+4. Notices, applicable rights and platforms
+Retain this license and copyright notices in all copies made under
+Section 2. No trademark or endorsement rights are granted.
+All rights not expressly granted are reserved. Nothing in these
+terms restricts non-waivable rights or exceptions under applicable
+law. If the Licensor publishes the Software on a hosting platform
+under terms that grant users limited rights to view, access or fork
+content within that service, this license does not revoke those
+platform-specific rights. Those rights do not by themselves grant
+permission for operational use, external redistribution or other
+uses beyond applicable platform terms.
+
+5. Authorized environments and data
+You must have authority to access the systems and process the data
+used in your evaluation. You are responsible for protecting your
+credentials, logs, reports and any confidential or personal data.
+The Software is a preview and its findings require independent review.
+
+6. Termination
+The permissions granted by this license terminate upon material
+breach of these terms. Upon termination, stop use and remove copies
+whose retention is not required or permitted by applicable law.
+Sections 3, 4, 5, 7 and 8 continue to apply to the extent appropriate.
+A separate written license is governed by its own terms.
+
+7. No warranty
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE
+IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING AS TO
+ACCURACY, FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY,
+NON-INFRINGEMENT, SECURITY, AVAILABILITY OR DETECTION COVERAGE.
+
+8. Limitation of liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR
+IS NOT LIABLE FOR ANY LOSS, DAMAGES, CLAIMS OR OTHER LIABILITY
+ARISING FROM THE SOFTWARE, THIS LICENSE, OR USE OR INABILITY TO USE
+THE SOFTWARE. NOTHING EXCLUDES LIABILITY THAT CANNOT LAWFULLY
+BE EXCLUDED OR LIMITED.
+
+Permission requests: contact the rights holder (Ahmed Almutairi) at
+10ahmad@gmail.com.

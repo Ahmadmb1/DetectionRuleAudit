@@ -1,0 +1,1 @@
+{"value":[{"name":"demo-rule","kind":"Scheduled","properties":{"displayName":"Activity","query":"DemoEvents | count","enabled":true}}]}
