@@ -1,3 +1,5 @@
+![DetectionRuleAudit](assets/DetectionRuleAudit-SocialPreview.jpg)
+
 # DetectionRuleAudit v0.2.1-preview
 
 Portable, vendor-neutral detection health checker for security analysts.
